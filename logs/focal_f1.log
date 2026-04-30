@@ -1,0 +1,49 @@
+
+========== [focal_f1] FOLD 1 ==========
+device: cuda  use_dann: False  use_gan: False
+train subjects: [8, 9, 10, 11, 12, 13, 14, 15]  (2200 files)
+test  subjects: [0, 1, 2, 3, 4, 5, 6, 7]  (3300 files)
+
+-- Phase 1: SKIPPED (no_gan / gan_epochs=0) --
+
+-- Phase 2: classifier --
+[ep 01/25] lam=0.00  L_cls=0.848  L_sub=1.868  test_acc=0.370  fine_acc=0.423
+[ep 02/25] lam=0.00  L_cls=0.806  L_sub=1.520  test_acc=0.547  fine_acc=0.655
+[ep 03/25] lam=0.00  L_cls=0.544  L_sub=1.704  test_acc=0.444  fine_acc=0.567
+[ep 04/25] lam=0.00  L_cls=0.221  L_sub=1.864  test_acc=0.665  fine_acc=0.704
+[ep 05/25] lam=0.00  L_cls=0.124  L_sub=1.216  test_acc=0.606  fine_acc=0.618
+[ep 06/25] lam=0.00  L_cls=0.370  L_sub=1.664  test_acc=0.703  fine_acc=0.754
+[ep 07/25] lam=0.00  L_cls=0.276  L_sub=1.607  test_acc=0.425  fine_acc=0.365
+[ep 08/25] lam=0.00  L_cls=0.072  L_sub=1.721  test_acc=0.740  fine_acc=0.763
+[ep 09/25] lam=0.00  L_cls=0.668  L_sub=1.691  test_acc=0.588  fine_acc=0.657
+[ep 10/25] lam=0.00  L_cls=0.068  L_sub=1.789  test_acc=0.768  fine_acc=0.784
+[ep 11/25] lam=0.00  L_cls=0.295  L_sub=1.705  test_acc=0.783  fine_acc=0.760
+[ep 12/25] lam=0.00  L_cls=0.084  L_sub=1.271  test_acc=0.721  fine_acc=0.698
+[ep 13/25] lam=0.00  L_cls=0.059  L_sub=1.756  test_acc=0.568  fine_acc=0.569
+[ep 14/25] lam=0.00  L_cls=0.086  L_sub=1.731  test_acc=0.611  fine_acc=0.575
+[ep 15/25] lam=0.00  L_cls=0.009  L_sub=1.608  test_acc=0.761  fine_acc=0.667
+[ep 16/25] lam=0.00  L_cls=0.021  L_sub=1.632  test_acc=0.824  fine_acc=0.787
+[ep 17/25] lam=0.00  L_cls=0.096  L_sub=1.812  test_acc=0.828  fine_acc=0.823
+[ep 18/25] lam=0.00  L_cls=0.013  L_sub=1.726  test_acc=0.616  fine_acc=0.553
+[ep 19/25] lam=0.00  L_cls=0.023  L_sub=1.602  test_acc=0.735  fine_acc=0.647
+[ep 20/25] lam=0.00  L_cls=0.042  L_sub=1.775  test_acc=0.643  fine_acc=0.685
+[ep 21/25] lam=0.00  L_cls=0.177  L_sub=1.672  test_acc=0.539  fine_acc=0.550
+[ep 22/25] lam=0.00  L_cls=0.010  L_sub=1.710  test_acc=0.816  fine_acc=0.757
+[ep 23/25] lam=0.00  L_cls=0.059  L_sub=1.760  test_acc=0.680  fine_acc=0.552
+[ep 24/25] lam=0.00  L_cls=0.051  L_sub=1.377  test_acc=0.765  fine_acc=0.790
+[ep 25/25] lam=0.00  L_cls=0.002  L_sub=1.604  test_acc=0.761  fine_acc=0.793
+
+fold 1 test accuracy: 0.7609
+per-class accuracy:
+   0 pinch_index     acc=0.857  n=300  <-- fine
+   1 palm_tilt       acc=0.983  n=300
+   2 finger_slide    acc=0.627  n=300  <-- fine
+   3 pinch_pinky     acc=0.800  n=300  <-- fine
+   4 slow_swipe      acc=0.833  n=300
+   5 swipe           acc=0.673  n=300
+   6 call            acc=0.967  n=300
+   7 finger_rub      acc=0.890  n=300  <-- fine
+   8 circle          acc=0.927  n=300
+   9 palm_hold       acc=0.540  n=300
+  10 push            acc=0.273  n=300
+  mean fine-grained accuracy: 0.7933

@@ -1,0 +1,12 @@
+
+========== [full_cv] FOLD 0 ==========
+device: cuda  use_dann: True  use_gan: True
+train subjects: [0, 1, 2, 3, 4, 5, 6, 7]  (3300 files)
+test  subjects: [8, 9, 10, 11, 12, 13, 14, 15]  (2200 files)
+
+-- Phase 1: training conditional WGAN-GP on fine-grained frames --
+  fine-grained frames: 29285
+  [GAN ep 1/12] D=-13.331 G=20.438
+  [GAN ep 2/12] D=-2.992 G=5.167
+  [GAN ep 3/12] D=-1.170 G=0.920
+  [GAN ep 4/12] D=-0.841 G=-2.044

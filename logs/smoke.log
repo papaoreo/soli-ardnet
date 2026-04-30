@@ -1,0 +1,28 @@
+
+========== [smoke] FOLD 0 ==========
+device: cuda  use_dann: True  use_gan: True
+train subjects: [0, 1, 2, 3, 4, 5, 6, 7]  (200 files)
+test  subjects: [8, 9, 10, 11, 12, 13, 14, 15]  (200 files)
+
+-- Phase 1: training conditional WGAN-GP on fine-grained frames --
+  fine-grained frames: 1811
+  [GAN ep 1/1] D=-22.871 G=25.565
+
+-- Phase 2: classifier + DANN + GAN-aug --
+[ep 01/1] lam=1.00  L_cls=0.929  L_sub=2.392  test_acc=0.095  fine_acc=0.250
+
+fold 0 test accuracy: 0.0950
+per-class accuracy:
+   0 pinch_index     acc=0.000  n=15  <-- fine
+   1 palm_tilt       acc=0.000  n=16
+   2 finger_slide    acc=1.000  n=19  <-- fine
+   3 pinch_pinky     acc=0.000  n=15  <-- fine
+   4 slow_swipe      acc=0.000  n=18
+   5 swipe           acc=0.000  n=17
+   6 call            acc=0.000  n=17
+   7 finger_rub      acc=0.000  n=14  <-- fine
+   8 circle          acc=0.000  n=11
+   9 palm_hold       acc=0.000  n=22
+  10 push            acc=0.000  n=11
+  11 no_gesture      acc=0.000  n=25
+  mean fine-grained accuracy: 0.2500
